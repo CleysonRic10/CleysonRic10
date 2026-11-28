@@ -17,7 +17,7 @@
 
 - [Carga de Caminhão](https://github.com/CleysonRic10/carga_caminhao): ferramenta para planejar o carregamento de caminhões.
 - [Empilhar Porão](https://github.com/CleysonRic10/empilhar_porao): ferramenta para organizar o empilhamento de carga no porão do navio.
-- [Site Estático](https://github.com/CleysonRic10/Site-estatico): site feito com HTML.
+- [Websites](https://github.com/CleysonRic10/Stranger-Things): sites.
 
 ---
 
