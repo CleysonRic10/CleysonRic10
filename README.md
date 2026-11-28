@@ -15,10 +15,9 @@
 
 ## 🧠 O que eu faço na prática
 
-✔️ Transformo problemas operacionais em soluções estruturadas  
-✔️ Automatizo controles e análises (dados, gráficos, relatórios)  
-✔️ Desenvolvo aplicações simples e funcionais (HTML / lógica)  
-✔️ Apoio decisões com dados reais da operação   
+- [Carga de Caminhão](https://github.com/CleysonRic10/carga_caminhao): ferramenta para planejar o carregamento de caminhões.
+- [Empilhar Porão](https://github.com/CleysonRic10/empilhar_porao): ferramenta para organizar o empilhamento de carga no porão do navio.
+- [Site Estático](https://github.com/CleysonRic10/Site-estatico): site feito com HTML.
 
 ---
 
