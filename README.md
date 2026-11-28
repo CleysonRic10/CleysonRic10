@@ -7,8 +7,8 @@
 ## 🚀 Sobre mim
 
 - 📦 Experiência em operações portuárias (embarque, descarga e limpeza industrial)
-- 📊 Desenvolvimento de soluções para análise (boas práticas) e tomada de decisão
-- 💡 Criação de ferramentas que conectam logísticas operação + tecnologia
+- 📊 Desenvolvimento de soluções de análise de dados para apoiar a tomada de decisão
+- 💡 Criação de ferramentas que conectam a operação logística à tecnologia
 - 🌱 Atualmente evoluindo em lógica de programação e aplicações web
 
 ---
