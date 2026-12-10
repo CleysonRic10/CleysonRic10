@@ -7,7 +7,7 @@
 ## 🚀 Sobre mim
 
 - 📦 Experiência em operações portuárias (embarque, descarga e limpeza industrial)
-- ⚙️ Formação em eletrotécnica e programação de CLP (Ladder)
+- ⚙️ Formação em eletrotécnica e programação de CLP
 - 🎓 Bacharel em Sistemas de Informação: lógica e linguagem de programação, desenvolvimento de software.
 - 📊 Desenvolvimento de soluções de análise de dados para apoiar a tomada de decisão
 - 💡 Criação de ferramentas que conectam a operação logística à tecnologia
