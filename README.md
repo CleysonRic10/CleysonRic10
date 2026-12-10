@@ -19,7 +19,7 @@
 - [Empilhar Porão](https://github.com/CleysonRic10/empilhar_porao): Projeto HTML/ThreeJS como ferramenta para estivagem de granéis em porões de navio.
 - [Seriado de TV](https://github.com/CleysonRic10/Stranger-Things): Site feito em HTML/CSS/JS como projeto prático de curso.
 - [Notas Fiscais/Preço Frete](https://github.com/CleysonRic10/portfolio-excel-vba): Planilhas de Excel automatizadas com linguagem VBA (Visual Basic for Applications) do Office.
-- [CLP – Partida direta](https://github.com/CleysonRic10/ladder-clp-partida-direta): Projetos de automação em Ladder feitos no OpenPLC Editor.
+- [Lógica de Partida Direta de Motor](https://github.com/CleysonRic10/ladder-clp-partida-direta): Projeto de automação CLP Ladder feito no OpenPLC Editor.
   
 ---
 
