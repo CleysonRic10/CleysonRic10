@@ -19,8 +19,8 @@
 - [Carga de Caminhão](https://github.com/CleysonRic10/carga_caminhao): Projeto HTML/ThreeJS como ferramenta para planejar o carregamento de caminhões.
 - [Empilhar Porão](https://github.com/CleysonRic10/empilhar_porao): Projeto HTML/ThreeJS como ferramenta para organizar o empilhamento de carga no porão do navio.
 - [Seriado de TV](https://github.com/CleysonRic10/Stranger-Things): Site feito em HTML/CSS/JS como projeto prático de curso para o lançamento promocional da nova temporada.
-- [Excel/VBA](https://github.com/CleysonRic10/portfolio-excel-vba): Projetos em desenvolvimento com linguagem de programação Visual Basic Application.
-- [Ladder CLP](https://github.com/CleysonRic10/ladder-clp-partida-direta): Projetos de automação em Ladder, com simulação e roteiro de testes.
+- [Excel/VBA](https://github.com/CleysonRic10/portfolio-excel-vba): Planilhas automatizadas em Excel com VBA (Visual Basic for Applications), de controle de notas fiscais, estoque e vendas. E Planilha de cálculo de preço de frete rodoviário.
+- [Ladder CLP – Partida direta](https://github.com/CleysonRic10/ladder-clp-partida-direta): Projetos de automação em Ladder (IEC 61131-3) feitos no OpenPLC Editor, com simulação e roteiro de testes.
   
 ---
 
@@ -58,7 +58,7 @@ Aplicar tecnologia para **resolver problemas reais da operação logística**, t
 
 ## ⚡ Diferencial
 
-Mais de 20 anos de experiência prática na operação industrial me permite desenvolver soluções que realmente funcionam no dia a dia.
+➕ 20 anos de experiência prática na operação industrial me permite desenvolver soluções que realmente funcionam no dia a dia.
 
 ---
 
