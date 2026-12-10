@@ -15,16 +15,16 @@
 
 ## 🧠 O que eu faço na prática
 
-- [Carga de Caminhão](https://github.com/CleysonRic10/carga_caminhao): ferramenta para planejar o carregamento de caminhões.
-- [Empilhar Porão](https://github.com/CleysonRic10/empilhar_porao): ferramenta para organizar o empilhamento de carga no porão do navio.
-- [Seriado de TV](https://github.com/CleysonRic10/Stranger-Things): Site de lançamento promocional da nova temporada, feito em HTML/CSS/JS como projeto prático de curso.
+- [Carga de Caminhão](https://github.com/CleysonRic10/carga_caminhao): Projeto HTML/ThreeJS como ferramenta para planejar o carregamento de caminhões.
+- [Empilhar Porão](https://github.com/CleysonRic10/empilhar_porao): Projeto HTML/ThreeJS como ferramenta para organizar o empilhamento de carga no porão do navio.
+- [Seriado de TV](https://github.com/CleysonRic10/Stranger-Things): Site feito em HTML/CSS/JS como projeto prático de curso para o lançamento promocional da nova temporada da Netflix.
 - [Excel/VBA](https://github.com/CleysonRic10/portfolio-excel-vba): Projetos em desenvolvimento com linguagem de programação Visual Basic Application.
 
 ---
 
 ## 🛠️ Tecnologias e Ferramentas
 
-- HTML / CSS / JS
+- HTML / CSS / JS / ThreeJS
 - VBA (Excel)
 - Lógica de Programação
 - Modelagem de Processos
