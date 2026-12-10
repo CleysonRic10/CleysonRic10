@@ -29,7 +29,6 @@
 - HTML / CSS / JS / ThreeJS
 - VBA (Excel)
 - CLP / Ladder (OpenPLC)
-- Lógica de Programação
 - Modelagem de Processos
 - Análise Operacional
 
