@@ -59,7 +59,6 @@ Aplicar tecnologia para **resolver problemas reais da operação logística**, t
 ## ⚡ Diferencial
 
 Mais de 20 anos de experiência prática na operação industrial me permite desenvolver soluções que realmente funcionam no dia a dia.
-- 🌱 Aplicações desenvolvidas em navegadores web sem instalação de programas.
 
 ---
 
