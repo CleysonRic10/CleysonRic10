@@ -15,11 +15,11 @@
 
 ## 🧠 O que eu faço na prática
 
-- [Carga de Caminhão](https://github.com/CleysonRic10/carga_caminhao): Projeto HTML/ThreeJS como ferramenta para planejar carga sobre eixos de caminhões.
-- [Empilhar Porão](https://github.com/CleysonRic10/empilhar_porao): Projeto HTML/ThreeJS como ferramenta para organizar o empilhamento de carga no porão do navio.
-- [Seriado de TV](https://github.com/CleysonRic10/Stranger-Things): Site feito em HTML/CSS/JS como projeto prático de curso para o lançamento promocional da nova temporada.
-- [Excel/VBA](https://github.com/CleysonRic10/portfolio-excel-vba): Planilhas automatizadas de controle de notas fiscais (estoque/vendas) e calculadora de preço de frete rodoviário.
-- [Ladder CLP – Partida direta](https://github.com/CleysonRic10/ladder-clp-partida-direta): Projetos de automação em Ladder (IEC 61131-3) feitos no OpenPLC Editor, com simulação e roteiro de testes.
+- [Carga de Caminhão](https://github.com/CleysonRic10/carga_caminhao): Projeto HTML/ThreeJS para planejar a carga sobre eixos de caminhões.
+- [Empilhar Porão](https://github.com/CleysonRic10/empilhar_porao): Projeto HTML/ThreeJS como ferramenta para estivagem de granéis em porões de navio.
+- [Seriado de TV](https://github.com/CleysonRic10/Stranger-Things): Site feito em HTML/CSS/JS como projeto prático de curso.
+- [Notas Fiscais/Preço Frete](https://github.com/CleysonRic10/portfolio-excel-vba): Planilhas de Excel automatizadas com linguagem VBA (Visual Basic for Applications) do Office.
+- [CLP – Partida direta](https://github.com/CleysonRic10/ladder-clp-partida-direta): Projetos de automação em Ladder feitos no OpenPLC Editor.
   
 ---
 
