@@ -17,7 +17,7 @@
 
 - [Carga de Caminhão](https://github.com/CleysonRic10/carga_caminhao): ferramenta para planejar o carregamento de caminhões.
 - [Empilhar Porão](https://github.com/CleysonRic10/empilhar_porao): ferramenta para organizar o empilhamento de carga no porão do navio.
-- [Seriado de TV](https://github.com/CleysonRic10/Stranger-Things): Websites HTML.
+- [Seriado de TV](https://github.com/CleysonRic10/Stranger-Things): Site promocional de lançamento da nova temporada, feito em HTML/CSS como projeto prático do curso.
 
 ---
 
