@@ -8,7 +8,7 @@
 
 - 📦 Experiência em operações portuárias (embarque, descarga e limpeza industrial)
 - ⚙️ Formação em eletrotécnica e programação de CLP (Ladder)
-- 🎓 Bacharel em Sistemas de Informação: lógica de programação e aplicações web
+- 🎓 Bacharel em Sistemas de Informação: lógica e linguagem de programação, desenvolvimento de software.
 - 📊 Desenvolvimento de soluções de análise de dados para apoiar a tomada de decisão
 - 💡 Criação de ferramentas que conectam a operação logística à tecnologia
 
