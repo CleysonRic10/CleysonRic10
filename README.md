@@ -16,7 +16,7 @@
 ## 🧠 O que eu faço na prática
 
 - [Carga de Caminhão](https://github.com/CleysonRic10/carga_caminhao): Projeto HTML/ThreeJS para planejar a carga sobre eixos de caminhões.
-- [Empilhar Porão](https://github.com/CleysonRic10/empilhar_porao): Projeto HTML/ThreeJS como ferramenta para estivagem de granéis em porões de navio.
+- [Estivagem em Porão](https://github.com/CleysonRic10/empilhar_porao): Projeto HTML/ThreeJS como ferramenta para granéis em porões de navio.
 - [Seriado de TV](https://github.com/CleysonRic10/Stranger-Things): Site feito em HTML/CSS/JS como projeto prático de curso.
 - [Notas Fiscais/Preço Frete](https://github.com/CleysonRic10/portfolio-excel-vba): Planilhas de Excel automatizadas com linguagem VBA (Visual Basic for Applications) do Office.
 - [Partida Direta de Motor](https://github.com/CleysonRic10/ladder-clp-partida-direta): Projeto CLP de automação linguagem Ladder feito no OpenPLC Editor.
