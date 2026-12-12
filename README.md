@@ -17,7 +17,7 @@
 
 - [Carga de Caminhão](https://github.com/CleysonRic10/carga_caminhao): Ferramenta HTML/ThreeJS de projeção de carga sobre eixos de caminhões.
 - [Estivagem em Porão](https://github.com/CleysonRic10/empilhar_porao): Projeto HTML/ThreeJS como ferramenta para granéis em porões de navio.
-- [Seriado de TV](https://github.com/CleysonRic10/Stranger-Things): Site feito em HTML/CSS/JS como material de divulgação de curso.
+- [Seriado de TV](https://github.com/CleysonRic10/Stranger-Things): Site HTML/CSS/JS como material de divulgação de curso.
 - [Notas Fiscais/Preço Frete](https://github.com/CleysonRic10/portfolio-excel-vba): Planilhas EXCEL/VBA precificação de produtos e serviços.
 - [Partida Direta de Motor](https://github.com/CleysonRic10/ladder-clp-partida-direta): Projeto de automação CLP linguagem LADDER.
   
@@ -27,7 +27,7 @@
 
 - HTML / CSS / JS / ThreeJS
 - VBA (Excel)
-- CLP / Ladder (OpenPLC)
+- CLP / Ladder
 - Modelagem de Processos
 - Análise Operacional
 
