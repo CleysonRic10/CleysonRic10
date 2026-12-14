@@ -15,7 +15,7 @@
 
 ## 🧠 O que eu faço na prática
 
-- [Carga de Caminhão](https://github.com/CleysonRic10/carga_caminhao): Ferramenta HTML/ThreeJS de projeção de distribuição de carga sobre eixos de caminhões, visando a melhor performance e menor desgaste.
+- [Carga Rodoviária](https://github.com/CleysonRic10/carga_caminhao): Projeto visual em HTML/ThreeJS sobre a distribuição de carga sobre eixos de caminhões, visando a melhor performance e diminuição de custos.
 - [Estivagem em Porão](https://github.com/CleysonRic10/empilhar_porao): Projeto em HTML/ThreeJS como ferramenta de padronização de estivagem de carga de navios.
 - [Seriado de TV](https://github.com/CleysonRic10/Stranger-Things): Site utiliza conhecimentos em HTML/CSS/JS como material elaborado em curso online.
 - [Notas Fiscais, Preço Frete](https://github.com/CleysonRic10/portfolio-excel-vba): Planilhas EXCEL/VBA explora a precificação de produtos e serviços.
