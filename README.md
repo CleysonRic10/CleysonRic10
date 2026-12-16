@@ -19,7 +19,7 @@
 - [Estivagem em Porão](https://github.com/CleysonRic10/empilhar_porao): Projeto em HTML/ThreeJS como ferramenta de padronização da estivagem de carga em navios.
 - [Seriado de TV](https://github.com/CleysonRic10/Stranger-Things): Site utiliza conhecimentos em HTML/CSS/JS de material de estudo em curso online.
 - [Notas Fiscais, Preço Frete](https://github.com/CleysonRic10/portfolio-excel-vba): Planilhas EXCEL/VBA explora a precificação de produtos e serviços.
-- [Ladder CLP – Projetos com OpenPLC](https://github.com/CleysonRic10/projetos-ladder-clp): Projeto de automação CLP em linguagem LADDER, com sirene, giroflex e controle de acionamentos por créditos.
+- [Ladder CLP – Projetos com OpenPLC](https://github.com/CleysonRic10/projetos-ladder-clp): Projetos de automação em LADDER no OpenPLC Editor: partida com pré-alarme e controle de créditos, e semáforo de 2 vias com temporizadores, IHM web e comunicação Modbus TCP, rodando em Docker.
 
 ---
 
