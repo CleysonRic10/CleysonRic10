@@ -25,11 +25,10 @@
 
 ## 🛠️ Tecnologias e Ferramentas
 
-- HTML / CSS / JS / ThreeJS
-- VBA (Excel)
-- CLP / Ladder
-- Modelagem de Processos
-- Análise Operacional
+- Automação: CLP / Ladder (IEC 61131-3), OpenPLC, Modbus TCP
+- Desenvolvimento: Python, HTML / CSS / JS, ThreeJS, VBA (Excel)
+- Infra e versionamento: Docker, Docker Compose, Git / GitHub
+- Processos: Modelagem de Processos, Análise Operacional
 
 ---
 
